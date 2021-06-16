@@ -22,7 +22,9 @@
 
 ## Header File RGBtoYUV.h
 ### _**Functions:**_
-### vFastRGBtoYUV
+### FastRGBtoYUV
+### RGB32_to_InPlaceGreyscale
+### RGB24_to_InPlaceGreyscale
 
 ## Header File YUVtoRGB.h
 ### _**Functions:**_
